@@ -42,7 +42,7 @@
     "dayjs": "1.11.23",
     "dotenv": "18.0.10",
     "jose": "6.2.18",
-    "maplibre-gl": "6.19.0",
+    "maplibre-gl": "6.20.0",
     "nanoid": "6.0.2",
     "prop-types": "15.8.1",
     "query-string": "10.0.0",
