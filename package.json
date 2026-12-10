@@ -65,7 +65,7 @@
     "concurrently": "10.1.0",
     "cssnano": "10.0.1",
     "cz-git": "1.14.1",
-    "oxfmt": "0.81.0",
+    "oxfmt": "0.82.0",
     "oxlint": "1.96.0",
     "tailwindcss": "4.3.5",
     "vite": "8.4.1",
